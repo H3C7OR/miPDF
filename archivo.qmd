@@ -1,0 +1,12 @@
+## markdown
+---
+title: "Mi Documento con Quarto y LaTeX"
+---
+
+ ## Introducción
+
+La famosa ecuación de Einstein es:
+
+$$
+E = mc^2
+$$
